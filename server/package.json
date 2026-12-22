@@ -1,0 +1,21 @@
+{
+  "name": "skyline-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "dev": "node --watch --env-file-if-exists=.env src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "pdfkit": "^0.15.0",
+    "skyline-weather": "file:.."
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}

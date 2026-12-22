@@ -1,0 +1,15 @@
+{
+  "name": "skyline-weather",
+  "version": "1.0.0",
+  "description": "Skyline — full-stack weather app (React + Express + SQLite) built for the PM Accelerator AI Engineer Intern assessment",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test"
+  },
+  "devDependencies": { "concurrently": "^9.1.0" },
+  "engines": { "node": ">=18.18" }
+}
